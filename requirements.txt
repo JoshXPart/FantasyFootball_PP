@@ -1,0 +1,12 @@
+nflreadpy
+polars
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+lightgbm
+shap
+pyarrow
+streamlit
+altair

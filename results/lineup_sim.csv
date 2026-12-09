@@ -1,0 +1,12 @@
+Model,Mean_lineup_points
+Baseline: last week,107.67647058823528
+Baseline: season avg,131.45176470588234
+Baseline: rolling 3,128.4470588235294
+Baseline: exp. weighted,136.44
+Shrunk baseline,131.0223529411765
+Ridge,137.24705882352941
+Random Forest,138.8564705882353
+XGBoost,137.4670588235294
+Residual Ridge,140.99058823529413
+Residual XGBoost,133.69411764705885
+Oracle (actual points),227.19764705882352
